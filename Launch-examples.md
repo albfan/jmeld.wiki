@@ -13,7 +13,7 @@ If you find snapshots from readme interesting, just try it issuing:
         $ unzip git.zip            
         $ cd ../../../../
 
-- Define a jdk7 on enviroment var `JAVA_HOME`
+- Define a jdk7 on enviroment var `JAVA_HOME`, compile and launch
 
     $ mvn clean install        
     $ mvnexec -CBDPaqf Vcs     
