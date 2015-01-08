@@ -2,23 +2,22 @@ Welcome to the jmeld wiki!
 
 If you find snapshots from readme interesting, just try it issuing:
     
-    $ git clone <repo>
-    $ cd <repo>
+- Clone repo
 
-Decompress a test git repo
+        $ git clone <repo>
+        $ cd <repo>
 
-    $ cd src/test/resources/vcs
-    $ unzip git.zip            
+- Decompress test git repo included
 
+        $ cd src/test/resources/vcs
+        $ unzip git.zip            
+        $ cd ../../../../
 
-    $ cd ../../../../
-
-Define JAVA_HOME to jdk7
-
+- Define a jdk7 on enviroment var `JAVA_HOME` 
     $ mvn clean install        
     $ mvnexec -CBDPaqf Vcs     
 
--C -B -D stands for no-clean, no-build, no-dependencies, see [mvnexec](albfan/mvnexec)
+`-C` `-B` `-D` stands for `--no-clean`, `--no-build`, `--no-dependencies`, see [mvnexec](https://github.com/albfan/mvnexec)
 
 That will lauch org.jmeld.VcsComparison. It has a main method who expect to locate `src/test/resources/vcs/git` repo
 
