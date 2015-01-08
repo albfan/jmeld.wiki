@@ -12,4 +12,4 @@ If you find snapshots from readme interesting, just try it issuing:
 
 That will lauch org.jmeld.VcsComparison. It has a main method who expect to locate `src/test/resources/vcs/git` repo
 
-![VcsComparison](res/jmeld-vcsdiff.png)
+![VcsComparison](https://raw.githubusercontent.com/albfan/jmeld/master/res/jmeld-vcsdiff.png)
